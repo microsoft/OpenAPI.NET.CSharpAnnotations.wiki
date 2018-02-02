@@ -9,11 +9,26 @@ You can see the buildable code samples that show you how to annotate your code [
 #### `<group>` 
 Example: `<group>Sample V1</group>`
 
- |  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
+|  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
-  | Text | `#/paths/{path}/{method}/tags` |
+| Text | `#/paths/{path}/{method}/tags` |
+
+#### `<summary>`
+Example: `<summary>API summary<summary>`
+
+|  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
+|:-------------:| -----|-----|
+| Text |`#/paths/{path}/{method}/summary` |  |
+
+#### `<remarks>`
+Example: `<remarks>API description<remarks>`
+
+|  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
+|:-------------:| -----|-----|
+| Text |`#/paths/{path}/{method}/description` |  |
 
 #### `<param>` when `in` attribute is not `body` 
+Example: `<param name="sampleHeaderParam1" cref="float" in="header">Header param 1</param>`
 
 |  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
@@ -22,16 +37,21 @@ Example: `<group>Sample V1</group>`
 | Attribute `in` | `#/paths/{path}/{method}/parameters/{i}/in` | |
 | Attribute `cref` | `#/paths/{path}/{method}/parameters/{i}/schema` | The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
 
-#### `<param>` when `in` attribute not `body` 
+#### `<param>` when `in` attribute is `body` 
+Example: `<param name="sampleObject" in="body"><see cref="SampleObject1"/>Sample object</param>`
 
 |  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
 | Text |`#/paths/{path}/{method}/requestBody/description`| |
-| Attribute `type` |`#/paths/{path}/{method}/requestBody/content`| |
+| Attribute `type` |`#/paths/{path}/{method}/requestBody/content`| Media type e.g. `application/json`|
 | Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/requestBody/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
 
 #### `<response>`
+Example: `<response code="200"><see cref="SampleObject1"/>The sample object updated</response>`
 
 |  Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
-| Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/requestBody/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
+| Attribute `code` |`#/paths/{path}/{method}/responses` | The HTTP Status code e.g. `200` |
+| Attribute `type` |`#/paths/{path}/{method}/responses/{statusCode}/content`| Media type e.g. `application/json`|
+| Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/responses/{statusCode}/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
+
