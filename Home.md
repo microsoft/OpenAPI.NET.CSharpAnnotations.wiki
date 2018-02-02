@@ -10,8 +10,8 @@ To do so, in Visual Studio, right click on your project and Select _Properties_.
 
 ### Annotation Guides
 
-* You can see the buildable code samples that show you how to annotate your code [here](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers). 
+* [Buildable code sample](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers).
 
-* You can also see full tag-by-tag annotation guide [here](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/XML-annotation-guide).
+* [Full tag-by-tag annotation guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/XML-annotation-guide).
 
-* The reader also provides a way to control which operations to include or exclude from the resulting documents or how to add certain annotations to all operations. Consult [this guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/configuration-XML-annotation-guide) to enable these optional features.
+* [Configuration XML annotation guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/configuration-XML-annotation-guide). Using configuration XML allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
