@@ -1,5 +1,7 @@
-OpenAPI.NET C# Comment Reader utilizes native VS XML annotations to construct the documentation and auto-generate code snippets for each API. 
+OpenAPI.NET C# Comment Reader utilizes native VS XML annotations to construct the OpenAPI document for the service. 
 
-As a first step, make sure that you have enabled your XML annotations to be dropped as part of your Build output for Swagger to pickup and use to generate documentation. In Visual Studio, right click on your project and Select _Properties_. Then choose the _Build_ tab, scroll down to _Output_ section and ensure that _XML documentation file_ is checked. Set the file path to: `bin\[YourServiceName].XML` or another file path of your choosing.
+First, make sure that you have enabled your XML annotations for your project to be dropped as part of the Build output. This XML file is needed as an input to the C# Comment Reader.
 
-In addition to the information provided below, we have provided buildable code samples that show you how to annotate your code located [here](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers).
+To do so, in Visual Studio, right click on your project and Select _Properties_. Then choose the _Build_ tab, scroll down to _Output_ section and ensure that _XML documentation file_ is checked. Set the file path to: `bin\[YourServiceName].XML` or another file path of your choosing.
+
+You can see the buildable code samples that show you how to annotate your code [here] (https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers). You can also see the full annotation guide below.
