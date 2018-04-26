@@ -8,16 +8,45 @@ Example: `<url>http://localhost:9000/V1/samples</url>`
 
 Examples:
 
-- Type of Path parameter is a primitive type
+- Type of parameter is a primitive type
 
- `<param name="samplePathParam1" cref="float" in="header">Header param 1</param>`
+ `<param name="samplePathParam1" cref="float" in="path">Path param 1</param>`
 
-- Type of Path parameter is a custom type
+- Type of parameter is a custom type
 
-`<param name="samplePathParam1" cref="SampleObject1" in="header">Header param 1</param>`
+`<param name="samplePathParam1" cref="SampleObject1" in="path">Path param 1</param>`
 
-- Type of Path parameter is a collection of custom type
+#### Query Parameter
 
+- Type of parameter is a primitive type
+
+ `<param name="sampleQueryParam1" cref="float" in="query">Query param 1</param>`
+
+- Type of parameter is a custom type
+
+`<param name="sampleQueryParam1" cref="SampleObject1" in="query">Query param 1</param>`
+
+#### Header
+
+- Type of parameter is a primitive type
+
+ `<param name="sampleHeaderParam1" cref="float" in="header">Header param 1</param>`
+
+- Type of parameter is a custom type
+
+`<param name="sampleHeaderParam1" cref="SampleObject1" in="header">Header param 1</param>`
+
+#### Request Body
+
+- Type of parameter is a primitive type
+
+ `<param name="sampleRequestContract" cref="string" in="body">Request contract</param>`
+
+- Type of parameter is a custom type
+
+`<param name="sampleRequestContract" cref="SampleObject1" in="body">Request contract</param>`
+
+- Type of parameter is a collection of custom type
 ```c#
 ///<param name="samplePathParam1" in="header">
 /// <see cref="List{T}"/>
@@ -25,7 +54,7 @@ Examples:
 /// Sample path parameter
 /// </param>
 ```
-- Type of Path parameter is a Dictionary of custom type 
+- Type of parameter is a Dictionary of custom type 
 
 ```c#
 ///<param name="samplePathParam1" in="header">
@@ -35,7 +64,7 @@ Examples:
 /// Sample path parameter
 /// </param>
 ```
-- Type of Path parameter is something like List<ISampleObject4<SampleObject1, SampleObject4>>
+- Type of parameter is something like List<ISampleObject4<SampleObject1, SampleObject4>>
 
 ```c#
 ///<param name="samplePathParam1" in="header">
