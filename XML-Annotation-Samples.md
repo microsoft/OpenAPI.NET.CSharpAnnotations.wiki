@@ -1,10 +1,10 @@
 ## Annotation Samples
 
-#### Annotate Url
+#### Url
 
 Example: `<url>http://localhost:9000/V1/samples</url>`
 
-#### Annotate Path Parameter
+#### Path Parameter
 
 Examples:
 
@@ -24,7 +24,7 @@ Examples:
 /// where T is <see cref="SampleObject2"/>
 /// Sample path parameter
 /// </param>
-
+```
 - Type of Path parameter is a Dictionary of custom type 
 
 ```c#
@@ -34,7 +34,7 @@ Examples:
 /// where TValue is <see cref="SampleObject4"/>
 /// Sample path parameter
 /// </param>
-
+```
 - Type of Path parameter is something like List<ISampleObject4<SampleObject1, SampleObject4>>
 
 ```c#
@@ -45,3 +45,4 @@ Examples:
 /// where T2 is <see cref="SampleObject4"/>
 /// Sample path parameter
 /// </param>
+```
