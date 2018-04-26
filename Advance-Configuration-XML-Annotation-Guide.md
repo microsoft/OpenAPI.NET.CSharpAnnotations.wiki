@@ -88,6 +88,7 @@ will yield 3 documents:
 - Full document with both operations
 - Document for Group1 with only the first operation
 - Document for Group2 with only the first operation.
+
 Note that the Group1 and Group2 document variants will also be associated with the `security` and `version` attributes as specified in the configuration.
 
 ### `<operation>`
