@@ -30,6 +30,8 @@ This section of the configuration indicates the manner in which the document sho
 
 #### `<variant>`
 
+_Remarks: Only one variant tag is supported._
+
 This tag indicates that one XML document can be forked into multiple OpenAPI documents, where certain operations will only be present in some documents.
 
 The `<name>` tag indicates the name of the tag that can be used to mark operations to be included.
