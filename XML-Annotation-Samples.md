@@ -1,10 +1,8 @@
-## Annotation Samples
-
-#### Url
+## Url
 
 Example: `<url>http://localhost:9000/V1/samples</url>`
 
-#### Path Parameter
+## Path Parameter
 
 Examples:
 
@@ -16,7 +14,7 @@ Examples:
 
 `<param name="samplePathParam1" cref="SampleObject1" in="path">Path param 1</param>`
 
-#### Query Parameter
+## Query Parameter
 
 - Type of parameter is a primitive type
 
@@ -26,7 +24,7 @@ Examples:
 
 `<param name="sampleQueryParam1" cref="SampleObject1" in="query">Query param 1</param>`
 
-#### Header
+## Header
 
 - Type of parameter is a primitive type
 
@@ -36,7 +34,7 @@ Examples:
 
 `<param name="sampleHeaderParam1" cref="SampleObject1" in="header">Header param 1</param>`
 
-#### Request Body
+## Request Body
 
 - Type of parameter is a primitive type
 
@@ -75,7 +73,7 @@ Examples:
 /// Request contract
 /// </param>
 ```
-#### Response
+## Response
 
 - 200 response with Type a primitive type
 
