@@ -48,30 +48,54 @@ Examples:
 
 - Type of parameter is a collection of custom type
 ```c#
-///<param name="samplePathParam1" in="header">
+/// <param name="sampleRequestContract" in="header">
 /// <see cref="List{T}"/>
 /// where T is <see cref="SampleObject2"/>
-/// Sample path parameter
+/// Request contract
 /// </param>
 ```
 - Type of parameter is a Dictionary of custom type 
 
 ```c#
-///<param name="samplePathParam1" in="header">
+/// <param name="sampleRequestContract" in="header">
 /// <see cref="Dictionary{TKey, TValue}"/>
 /// where TKey is <see cref="SampleObject1"/>
 /// where TValue is <see cref="SampleObject4"/>
-/// Sample path parameter
+/// Request contract
 /// </param>
 ```
 - Type of parameter is something like List<ISampleObject4<SampleObject1, SampleObject4>>
 
 ```c#
-///<param name="samplePathParam1" in="header">
+/// <param name="sampleRequestContract" in="header">
 /// <see cref="List{T}"/>
 /// where T is <see cref="ISampleObject4{T1,T2}"/>
 /// where T1 is <see cref="SampleObject1"/>
 /// where T2 is <see cref="SampleObject4"/>
-/// Sample path parameter
+/// Request contract
 /// </param>
 ```
+#### Response
+
+- 200 response with Type a primitive type
+
+ `<response code="200"><see cref="string"/>Success</param>`
+
+- 200 response with custom type
+
+`<response code="200"><see cref="SampleResponseObject"/>Success</param>`
+
+- Multiple response codes
+
+```c#
+/// <response code="200">
+/// <see cref="List{T}"/>
+/// where T is <see cref="ISampleObject4{T1,T2}"/>
+/// where T1 is <see cref="SampleObject1"/>
+/// where T2 is <see cref="SampleObject4"/>
+/// List of sample objects
+/// </response>
+/// <response code="400"><see cref="string"/>Bad request</response>
+```
+
+- Response with complex types please refer to see cref examples for Requst Contract
