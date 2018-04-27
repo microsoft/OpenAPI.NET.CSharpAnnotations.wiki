@@ -7,7 +7,7 @@ This feature allows you to specify annotations that logically apply to either th
 <configuration>
   <document>
     <variant>
-      <name>swagger</name>
+      <name>[Your variant name]</name>
       <options>
         <option security="sg1" version="V2">Group1</option>
         <option security="sgnotexist" version="V2">Group2</option>
@@ -54,8 +54,8 @@ For example, parsing the operations below:
         /// <param name="queryBool" required="true" cref="bool" in="query">Sample query boolean</param>
         /// <response code="200"><see cref="SampleObject1"/>Sample object retrieved</response>
         /// <response code="400"><see cref="string"/>Bad request</response>
-        /// <swagger>Group1</swagger>
-        /// <swagger>Group2</swagger>
+        /// <[Your variant name]>Group1</[Your variant name]>
+        /// <[Your variant name]>Group2</[Your variant name]>
         /// <returns>The sample object 1</returns>
         [HttpPost]
         [Route("/V1/samples/{id}?queryBool={queryBool}")]
