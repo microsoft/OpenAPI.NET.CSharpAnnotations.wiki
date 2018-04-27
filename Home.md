@@ -16,4 +16,4 @@ To do so, in Visual Studio, right click on your project and Select _Properties_.
 
 * [Advance Configuration XML annotation guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/Advance-Configuration-XML). Using configuration XML allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
 
-* [XML Annotation Samples](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/XML-Annotation-Samples)
+* [C# Comment Samples](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/XML-Comment-Samples)
