@@ -38,11 +38,11 @@ Examples:
 
 - Type of parameter is a primitive type
 
- `<param name="sampleRequestContract" cref="string" in="body">Request contract</param>`
+ `<param name="sampleRequestContract" in="body">see cref="string"/>Request contract</param>`
 
 - Type of parameter is a custom type
 
-`<param name="sampleRequestContract" cref="SampleObject1" in="body">Request contract</param>`
+`<param name="sampleRequestContract" in="body">see cref="SampleObject1"/>Request contract</param>`
 
 - Type of parameter is a collection of custom type
 ```c#
@@ -83,7 +83,7 @@ Examples:
 
 `<response code="200"><see cref="SampleResponseObject"/>Success</param>`
 
-- Multiple response codes
+- Multiple response codes(200,400)
 
 ```c#
 /// <response code="200">
@@ -94,6 +94,16 @@ Examples:
 /// List of sample objects
 /// </response>
 /// <response code="400"><see cref="string"/>Bad request</response>
+```
+
+- Polymorphic response code(i.e. if a response code can be of multiple types)
+
+```c#
+/// <response code="200"><see cref="string"/></response>
+/// <response code="200">
+/// <see cref="List{T}"/>/// where T is <see cref="SampleObject1"/>
+/// List of sample objects
+/// </response>
 ```
 
 - Response with complex types please refer to see cref examples for Requst Contract
