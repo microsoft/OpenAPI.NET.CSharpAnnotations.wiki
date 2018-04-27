@@ -12,8 +12,8 @@ To do so, in Visual Studio, right click on your project and Select _Properties_.
 
 * [Buildable code sample](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers).
 
-* [Full C# comment tag-by-tag guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/C%23-Comment-Tag-Guide).
-
-* [Advance Configuration XML annotation guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/Advance-Configuration-XML). Using configuration XML allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
+* [C# comment tag-by-tag guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/C%23-Comment-Tag-Guide).
 
 * [C# Comment Samples](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/C%23-Comment-Samples)
+
+* [Advance Configuration XML annotation guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/Advance-Configuration-XML). Using configuration XML allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
