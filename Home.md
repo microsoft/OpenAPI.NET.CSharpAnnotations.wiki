@@ -1,4 +1,4 @@
-Welcome to the OpenAPI.NET C# Comment Reader wiki!
+Welcome to the OpenAPI.NET C# Annotation Document Generator wiki!
 
 ### Introduction
 
