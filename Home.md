@@ -2,7 +2,7 @@ Welcome to the OpenAPI.NET C# Annotation Document Generator wiki!
 
 ### Introduction
 
-OpenAPI.NET C# Comment Reader utilizes native VS XML annotations to construct the OpenAPI document for the service. 
+OpenAPI.NET C# Document Generator utilizes native VS XML annotations to construct the OpenAPI document for the service. 
 
 First, make sure that you have enabled your XML annotations for your project to be dropped as part of the Build output. This XML file is needed as an input to the C# Comment Reader.
 
