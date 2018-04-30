@@ -10,7 +10,8 @@ To do so, in Visual Studio, right click on your project and Select _Properties_.
 
 ### Annotation Guides
 
-* [Buildable Code Sample](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpComment.Reader.Tests.SampleApis/Controllers).
+* [Buildable Code Sample]
+(https://github.com/Microsoft/OpenAPI.NET.CSharpComment/tree/master/test/Microsoft.OpenApi.CSharpAnnotations.DocumentGeneration.Tests.SampleApis/Controllers).
 
 * [C# Comment Tag-By-Tag Guide](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/C%23-Comment-Tag-Guide).
 
