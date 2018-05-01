@@ -16,4 +16,4 @@ To do so, in Visual Studio, right click on your project and Select _Properties_.
 
 * [C# Comment Samples](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/C%23-Comment-Samples)
 
-* [Advance Configuration XML](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/Advance-Configuration-XML) : This allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
+* [Advanced Configuration XML](https://github.com/Microsoft/OpenAPI.NET.CSharpComment/wiki/Advanced-Configuration-XML) : This allows you to control which operations to include or exclude from the resulting documents or add certain annotations to all or some operations.
