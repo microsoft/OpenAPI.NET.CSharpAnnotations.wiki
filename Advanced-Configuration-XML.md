@@ -97,4 +97,4 @@ This section of the configuration indicates the manner in which each operation s
 
 #### `<annotation>`
 
-This applies all of its children to operations with given tag (or all operation if tag attribute is not present).
+This applies all of its children to operations with given tag (or all operations if tag attribute is not present).
