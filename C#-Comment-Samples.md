@@ -38,11 +38,11 @@ Examples:
 
 - Type of parameter is a primitive type
 
- `<param name="sampleRequestContract" in="body">see cref="string"/>Request contract</param>`
+ `<param name="sampleRequestContract" in="body"><see cref="string"/>Request contract</param>`
 
 - Type of parameter is a custom type
 
-`<param name="sampleRequestContract" in="body">see cref="SampleObject1"/>Request contract</param>`
+`<param name="sampleRequestContract" in="body"><see cref="SampleObject1"/>Request contract</param>`
 
 - Type of parameter is a collection of custom type
 ```c#
