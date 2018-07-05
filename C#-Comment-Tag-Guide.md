@@ -74,3 +74,29 @@ Alternate tag(s) allowed: `<responseType>`
 | Attribute `type` |`#/paths/{path}/{method}/responses/{statusCode}/content`| Media type e.g. `application/json`|
 | Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/responses/{statusCode}/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
 
+#### `<header>`
+Example: `<header name="TestHeader" cref="string"><description>Test Header</description></header>`
+
+Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
+|:-------------:| -----|-----|
+| Attribute `name` |`#/paths/{path}/{method}/responses/{code}/headers/{string}` | Unique string which will be used as the key to map a header name to its definition |
+| Attribute `description` |`#/paths/{path}/{method}/responses/{code}/headers/{string}`| Description of the header |
+| Attribute `cref`|`#/paths/{path}/{method}/responses/{code}/headers/{string}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
+
+#### `<example>`
+Example tag can be used as nested tag for any param or response tag.
+
+Example: 
+
+1) `<example name="Example one"><value>First example</value></example>`
+2) `<example><value><see cref="Examples.SampleObject1Example"/></value></example>`
+3) `<example><summary>Test Example</summary><url>https://example</url></example>`
+
+Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
+|:-------------:| -----|-----|
+| Attribute `name` |`#/paths/{path}/{method}/requestBody/examples/{i}` | Unique string which will be used as the key to map a example name to its value |
+| Attribute `summary` |`#/paths/{path}/{method}/requestBody/examples/{i}/summary`| Summary of the example |
+| Attribute `value` |`#/paths/{path}/{method}/requestBody/examples/{i}/value`| Embedded literal example. |
+| Attribute `url` |`#/paths/{path}/{method}/requestBody/examples/{i}/externalValue`| A URL that points to the literal example. |
+
+The value and url tag are mutually exclusive.
