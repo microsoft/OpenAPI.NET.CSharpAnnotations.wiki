@@ -107,3 +107,85 @@ Examples:
 ```
 
 - Response with complex types please refer to see cref examples for Requst Contract
+
+### Response Header
+
+```c#
+/// <response code="200">
+/// <see cref="string"/>
+/// Sample objects
+///     <header name="X-Header" cref="string"><description>Test Header</description></header>
+/// </response>
+```
+
+## Example
+
+Example tag can be nested inside any param, response tag.
+
+- For a simple example that can be represented inline of tag (this can’t be used for content type application/xml)
+
+```c#
+/// <param name="sampleObject" in="body">
+///     <see cref="SampleObject3"/>
+///     Sample object
+///     <example>
+///         <value>
+///         {\"samplePropertyBool\":true,\"samplePropertyEnum\":\"SampleEnumValue2\"}
+///         </value>
+///         <summary>
+///         Sample Example
+///         </summary>
+///     </example>
+/// </param>
+```
+- For examples that can't be represented inline, include a static string field like below and reference it as cref and generation library will use reflection to fetch the value of the field from the provided contract assemblies.
+
+```c#
+public static string example = "{\"samplePropertyBool\":true,\"samplePropertyEnum\":\"SampleEnumValue2\"}";
+
+/// <response code="200">
+///     <see cref="SampleObject1"/>
+///     <example>
+///         <value>
+///             <see cref="SampleControllerV1.example"/>
+///         </value>
+///         <summary>
+///         Sample Example
+///         <summary>
+///     </example>
+/// </response>
+```
+
+- To reference a url for example value
+
+```c#
+/// <param name="sampleHeader" in="header">
+///     <see cref="string"/>
+///     Sample Header
+///     <example>
+///         <url>
+///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
+///         </url>
+///         Sample Example
+///     </example>
+/// </param>
+```
+
+- To provide more than one example, name should be unique as its used as key for the examples map. If no name is provided generation library will generate one for you.
+
+```c#
+/// <param name="sampleObject" in="body">
+///     <see cref="SampleObject3"/>
+///     Sample object
+///     <example name="example1">
+///         <url>
+///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
+///         </url>
+///     </example>
+///     <example name="example2">
+///         <url>
+///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
+///         </url>
+///     </example>
+/// </param>
+```
