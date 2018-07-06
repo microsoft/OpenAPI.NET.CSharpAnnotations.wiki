@@ -110,6 +110,8 @@ Examples:
 
 ### Response Header
 
+"name" should be unique across header tags as its used as key for headers map.
+
 ```c#
 /// <response code="200">
 /// <see cref="string"/>
