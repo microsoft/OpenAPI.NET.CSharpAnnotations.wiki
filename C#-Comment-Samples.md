@@ -115,8 +115,8 @@ Examples:
 ```c#
 /// <response code="200">
 /// <see cref="string"/>
-/// Sample objects
 ///     <header name="X-Header" cref="string"><description>Test Header</description></header>
+/// Sample objects
 /// </response>
 ```
 
@@ -129,7 +129,6 @@ Example tag can be nested inside any param, response tag.
 ```c#
 /// <param name="sampleObject" in="body">
 ///     <see cref="SampleObject3"/>
-///     Sample object
 ///     <example>
 ///         <value>
 ///         {\"samplePropertyBool\":true,\"samplePropertyEnum\":\"SampleEnumValue2\"}
@@ -138,6 +137,7 @@ Example tag can be nested inside any param, response tag.
 ///         Sample Example
 ///         </summary>
 ///     </example>
+///     Sample object
 /// </param>
 ```
 - For examples that can't be represented inline, include a static string field like below and reference it as cref and generation library will use reflection to fetch the value of the field from the provided contract assemblies.
@@ -163,13 +163,13 @@ public static string example = "{\"samplePropertyBool\":true,\"samplePropertyEnu
 ```c#
 /// <param name="sampleHeader" in="header">
 ///     <see cref="string"/>
-///     Sample Header
 ///     <example>
 ///         <url>
 ///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
 ///         </url>
 ///         Sample Example
 ///     </example>
+///     Sample Header
 /// </param>
 ```
 
@@ -178,7 +178,6 @@ public static string example = "{\"samplePropertyBool\":true,\"samplePropertyEnu
 ```c#
 /// <param name="sampleObject" in="body">
 ///     <see cref="SampleObject3"/>
-///     Sample object
 ///     <example name="example1">
 ///         <url>
 ///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
@@ -189,5 +188,6 @@ public static string example = "{\"samplePropertyBool\":true,\"samplePropertyEnu
 ///         http://example.org/petapi-examples/openapi.json#/components/examples/name-example
 ///         </url>
 ///     </example>
+///     Sample object
 /// </param>
 ```
