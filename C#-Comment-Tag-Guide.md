@@ -40,7 +40,7 @@ Example: `<param name="sampleHeaderParam1" cref="float" in="header">Header param
 
 Alternate tag(s) allowed: 
 * `<queryParam>` (equivalent to `<param in="query">`)
-* `<headerParam>` (equivalent to `<param in="header">`)
+* `<header>` (equivalent to `<param in="header">`)
 * `<pathParam>` (equivalent to `<param in="path">`) 
 
 Remarks: If `in` attribute is not given but the parameter name is present in the `<url>` tag, the processor will also automatically populate the `in` attribute for that `<param>` tag as either `path` or `query` as appropriate.
