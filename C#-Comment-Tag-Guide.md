@@ -74,7 +74,7 @@ Alternate tag(s) allowed: `<responseType>`
 | Attribute `type` |`#/paths/{path}/{method}/responses/{statusCode}/content`| Media type e.g. `application/json`|
 | Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/responses/{statusCode}/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
 
-#### `<header>`
+#### `<header>` for response header
 Example: `<header name="TestHeader" cref="string"><description>Test Header</description></header>`
 
 Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
