@@ -80,8 +80,9 @@ Example: `<header name="TestHeader" cref="string"><description>Test Header</desc
 Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
 | Attribute `name` |`#/paths/{path}/{method}/responses/{code}/headers/{string}` | Unique string which will be used as the key to map a header name to its definition |
-| Attribute `description` |`#/paths/{path}/{method}/responses/{code}/headers/{string}`| Description of the header |
-| Attribute `cref`|`#/paths/{path}/{method}/responses/{code}/headers/{string}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
+| Attribute `cref`|`#/paths/{path}/{method}/responses/{code}/headers/{string}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it.|
+| Tag`description` |`#/paths/{path}/{method}/responses/{code}/headers/{string}`| Description of the header |
+
 
 #### `<example>`
 Example tag can be used as nested tag for any param or response tag.
@@ -95,8 +96,8 @@ Example:
 Part of the tag   | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
 |:-------------:| -----|-----|
 | Attribute `name` |`#/paths/{path}/{method}/requestBody/examples/{i}` | Unique string which will be used as the key to map a example name to its value |
-| Attribute `summary` |`#/paths/{path}/{method}/requestBody/examples/{i}/summary`| Summary of the example |
-| Attribute `value` |`#/paths/{path}/{method}/requestBody/examples/{i}/value`| Embedded literal example. |
-| Attribute `url` |`#/paths/{path}/{method}/requestBody/examples/{i}/externalValue`| A URL that points to the literal example. |
+| Tag`summary` |`#/paths/{path}/{method}/requestBody/examples/{i}/summary`| Summary of the example |
+| Tag`value` |`#/paths/{path}/{method}/requestBody/examples/{i}/value`| Embedded literal example. |
+| Tag`url` |`#/paths/{path}/{method}/requestBody/examples/{i}/externalValue`| A URL that points to the literal example. |
 
 The value and url tag are mutually exclusive.
