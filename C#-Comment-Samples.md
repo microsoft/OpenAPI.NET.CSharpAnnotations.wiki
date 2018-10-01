@@ -73,6 +73,11 @@ Examples:
 /// Request contract
 /// </param>
 ```
+- To set the Content-Type of Request body, use type attribute
+
+```c#
+///<param name="sampleObject" in="body" type="application/x-www-form-urlencoded"><see cref="SampleObject1"/>Sample object</param>
+```
 ## Response
 
 - 200 response with Type a primitive type
