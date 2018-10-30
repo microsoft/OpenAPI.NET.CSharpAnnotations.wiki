@@ -196,3 +196,56 @@ public static string example = "{\"samplePropertyBool\":true,\"samplePropertyEnu
 ///     Sample object
 /// </param>
 ```
+
+### Security
+Security tag can be used to document security schemes
+
+Example:
+
+1) For http type
+
+```c#
+    /// <security type="http" name="http-bearer">
+    ///     <description>Test security</description>
+    ///     <scheme>bearer</scheme>
+    ///     <bearerFormat>JWT</bearerFormat>
+    /// </security>
+```
+2) For OAuth type
+
+```c#
+    /// <security type="oauth2" name="oauth">
+    ///     <description>Test security</description>
+    ///     <flow type="implicit">
+    ///         <authorizationUrl>https://example.com/api/oauth/dialog</authorizationUrl>
+    ///         <refreshUrl>https://example.com/api/oauth/dialog</refreshUrl>
+    ///         <scope name="scope1">
+    ///             <description>Example flow description</description>
+    ///         </scope>
+    ///     </flow>
+    /// </security>
+```
+
+3) For OpenIdConnect type
+
+```c#
+    /// <security type="openIdConnect" name="openIdConnect">
+    ///     <description>Test security</description>
+    ///     <openIdConnectUrl>https://example.com/api/oauth/dialog</openIdConnectUrl>
+    ///     <scope name="scope1">
+    ///         <description>Scope 1 description</description>    
+    ///     </scope>
+    ///     <scope name="scope2">
+    ///         <description>Scope 2 description</description>    
+    ///     </scope>
+    /// </security>
+```
+
+4) For ApiKey type
+
+```c#
+/// <security type="apiKey" name="apiKey">
+    ///     <description>Test security</description>
+    ///     <in>query</in>
+    /// </security>
+```
