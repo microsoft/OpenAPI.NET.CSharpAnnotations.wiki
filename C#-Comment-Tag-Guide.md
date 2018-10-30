@@ -145,9 +145,9 @@ Example:
     ///     </scope>
     /// </security>
 ```
-Part of the tag   | Applied To Security Scheme Type | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks |
-|-----| -----|-----|-----|-----|
-| Attribute `type` in Tag `security` | http, apiKey,oauth2, openIdConnect | `#/components/securitySchemes/{name}/type` | REQUIRED. The type of the security scheme. Valid values are "apiKey", "http", "oauth2", "openIdConnect". |
+Part of the tag   | Applied To Security Scheme Type | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks
+---|:-----:|-----|-----
+Attribute `type` in Tag `security` | http, apiKey,oauth2, openIdConnect | `#/components/securitySchemes/{name}/type` | REQUIRED. The type of the security scheme. Valid values are "apiKey", "http", "oauth2", "openIdConnect". |
 | Attribute `name` in Tag `security`  | http, apiKey,oauth2, openIdConnect | `#/components/securitySchemes/{name}` | REQUIRED. The unique identifier to identify the name of the security scheme. |
 | Tag `description` in Tag `security` | http, apiKey,oauth2, openIdConnect | `#/components/securitySchemes/{name}/description` | OPTIONAL. A short description for security scheme. |
 | Tag `openIdConnectUrl` in Tag `security` | openIdConnect | `#/components/securitySchemes/{name}/openIdConnectUrl` | REQUIRED. OpenId Connect URL to discover OAuth2 configuration values. This MUST be in the form of a URL. |
