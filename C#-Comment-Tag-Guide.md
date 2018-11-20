@@ -145,6 +145,15 @@ Example:
     ///     </scope>
     /// </security>
 ```
+
+4) For ApiKey type
+
+```c#
+    /// <security type="apiKey" name="apiKey">
+    ///     <in>query</in>
+    /// </security>
+```
+
 Part of the tag   | Applied To Security Scheme Type | JSON pointer to corresponding OpenAPI document (V3.0) entity  | Remarks
 ---|:-----:|-----|-----
 Attribute `type` in Tag `security` | http, apiKey,oauth2, openIdConnect | `#/components/securitySchemes/{name}/type` | **REQUIRED**. The type of the security scheme. Valid values are "apiKey", "http", "oauth2", "openIdConnect".
