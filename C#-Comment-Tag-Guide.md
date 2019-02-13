@@ -64,7 +64,7 @@ Alternate tag(s) allowed: `<requestType>`
 | Attribute `cref` of inner node `<see>` |`#/paths/{path}/{method}/requestBody/content/{type}/schema`| The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
 
 #### `<response>`
-Example: `<response code="200"><see cref="SampleObject1"/>The sample object updated</response>`
+Example: `<response code="200" type="application/json"><see cref="SampleObject1"/>The sample object updated</response>`
 
 Alternate tag(s) allowed: `<responseType>`
 
