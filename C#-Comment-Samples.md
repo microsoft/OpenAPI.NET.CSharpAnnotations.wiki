@@ -8,7 +8,7 @@ Examples:
 
 - Type of parameter is a primitive type
 
- `<param name="samplePathParam1" cref="float" in="path">Path param 1</param>`
+ `<param name="samplePathParam1" cref="float" in="path" required="true">Path param 1</param>`
 
 - Type of parameter is a custom type
 
