@@ -36,7 +36,7 @@ Example: `<remarks>API description<remarks>`
 | Text |`#/paths/{path}/{method}/description` |  |
 
 #### `<param>` when `in` attribute is not `body` 
-Example: `<param name="sampleHeaderParam1" cref="float" in="header">Header param 1</param>`
+Example: `<param name="sampleHeaderParam1" cref="float" in="header" required="true">Header param 1</param>`
 
 Alternate tag(s) allowed: 
 * `<queryParam>` (equivalent to `<param in="query">`)
@@ -51,6 +51,7 @@ Remarks: If `in` attribute is not given but the parameter name is present in the
 | Attribute `name` | `#/paths/{path}/{method}/parameters/{i}/name` | |
 | Attribute `in` | `#/paths/{path}/{method}/parameters/{i}/in` | |
 | Attribute `cref` | `#/paths/{path}/{method}/parameters/{i}/schema` | The type provided can be a primitive type or a class. The reader will resolve it using the given DLLs and create an appropriate schema object for it. |
+| Attribute `required` | `#/paths/{path}/{method}/parameters/{i}/required` | Determines whether this parameter is mandatory.If the parameter location is "path", this property is REQUIRED and its value MUST be true. Otherwise, the property MAY be included and its default value is false. |
 
 #### `<param>` when `in` attribute is `body` 
 Example: `<param name="sampleObject" in="body"><see cref="SampleObject1"/>Sample object</param>`
